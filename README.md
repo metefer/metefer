@@ -12,7 +12,7 @@ A high school student from Turkey focused on **robotics, electronics, and game d
 
 ### 🔗 Connect with me
 <p align="left">
-  <a href="https://instagram.com/metefer" target="_blank">
+  <a href="https://instagram.com/mete_ferr" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" width="30"/>
   </a>
 </p>
